@@ -5,7 +5,7 @@ numpy==2.2.6
 tokenizers==0.21.2
 huggingface-hub==0.33.4
 PyYAML==6.0.2
-filelock==3.18.0
+filelock==4.3.0
 fsspec==2025.3.0
 packaging==25.0
 regex==2024.11.6
