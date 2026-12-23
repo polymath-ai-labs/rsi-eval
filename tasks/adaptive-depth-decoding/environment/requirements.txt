@@ -1,0 +1,6 @@
+vllm==0.10.1.1
+transformers==4.56.2
+safetensors==0.6.2
+huggingface_hub==0.35.3
+numpy==2.2.6
+pyarrow==21.0.0

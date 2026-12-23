@@ -1,0 +1,2819 @@
+{
+  "batch_size": 32,
+  "requests": [
+    {
+      "images": [
+        "hidden/000000270883.jpg",
+        "hidden/000000475064.jpg",
+        "hidden/000000520910.jpg",
+        "hidden/000000487583.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000058655.jpg",
+        "hidden/000000197022.jpg",
+        "hidden/000000462756.jpg",
+        "hidden/000000141328.jpg",
+        "hidden/000000493799.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000215644.jpg",
+        "hidden/000000507235.jpg",
+        "hidden/000000461009.jpg",
+        "hidden/000000157767.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000094326.jpg",
+        "hidden/000000453708.jpg",
+        "hidden/000000285894.jpg",
+        "hidden/000000517056.jpg",
+        "hidden/000000196141.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000436883.jpg",
+        "hidden/000000095843.jpg",
+        "hidden/000000034071.jpg",
+        "hidden/000000384527.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000504439.jpg",
+        "hidden/000000232684.jpg",
+        "hidden/000000255824.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000063602.jpg",
+        "hidden/000000340272.jpg",
+        "hidden/000000372466.jpg",
+        "hidden/000000283113.jpg",
+        "hidden/000000137950.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000319935.jpg",
+        "hidden/000000228214.jpg",
+        "hidden/000000206487.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000490470.jpg",
+        "hidden/000000218362.jpg",
+        "hidden/000000002592.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000451043.jpg",
+        "hidden/000000186282.jpg",
+        "hidden/000000423971.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000193162.jpg",
+        "hidden/000000424349.jpg",
+        "hidden/000000463647.jpg",
+        "hidden/000000438862.jpg",
+        "hidden/000000449996.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000029675.jpg",
+        "hidden/000000516316.jpg",
+        "hidden/000000101068.jpg",
+        "hidden/000000541291.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000414170.jpg",
+        "hidden/000000243344.jpg",
+        "hidden/000000169076.jpg",
+        "hidden/000000034873.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000529105.jpg",
+        "hidden/000000094614.jpg",
+        "hidden/000000094852.jpg",
+        "hidden/000000240767.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000513484.jpg",
+        "hidden/000000047585.jpg",
+        "hidden/000000533958.jpg",
+        "hidden/000000345261.jpg",
+        "hidden/000000044877.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000110999.jpg",
+        "hidden/000000171611.jpg",
+        "hidden/000000313454.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000538067.jpg",
+        "hidden/000000435205.jpg",
+        "hidden/000000474452.jpg",
+        "hidden/000000245764.jpg",
+        "hidden/000000187734.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000023666.jpg",
+        "hidden/000000378605.jpg",
+        "hidden/000000023034.jpg",
+        "hidden/000000223789.jpg",
+        "hidden/000000544519.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000439525.jpg",
+        "hidden/000000455624.jpg",
+        "hidden/000000157418.jpg",
+        "hidden/000000538236.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000233727.jpg",
+        "hidden/000000498709.jpg",
+        "hidden/000000174123.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000137246.jpg",
+        "hidden/000000293071.jpg",
+        "hidden/000000525286.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000336356.jpg",
+        "hidden/000000120420.jpg",
+        "hidden/000000055528.jpg",
+        "hidden/000000168974.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000400794.jpg",
+        "hidden/000000325838.jpg",
+        "hidden/000000439426.jpg",
+        "hidden/000000533816.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000388258.jpg",
+        "hidden/000000379800.jpg",
+        "hidden/000000282912.jpg",
+        "hidden/000000050165.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000142971.jpg",
+        "hidden/000000276434.jpg",
+        "hidden/000000169076.jpg",
+        "hidden/000000492992.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000417249.jpg",
+        "hidden/000000167898.jpg",
+        "hidden/000000213422.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000020247.jpg",
+        "hidden/000000096001.jpg",
+        "hidden/000000452793.jpg",
+        "hidden/000000329041.jpg",
+        "hidden/000000097278.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000552883.jpg",
+        "hidden/000000519491.jpg",
+        "hidden/000000288584.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000384527.jpg",
+        "hidden/000000496571.jpg",
+        "hidden/000000099810.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000577862.jpg",
+        "hidden/000000488664.jpg",
+        "hidden/000000034873.jpg",
+        "hidden/000000508602.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000384661.jpg",
+        "hidden/000000172946.jpg",
+        "hidden/000000304817.jpg",
+        "hidden/000000341828.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000427055.jpg",
+        "hidden/000000047121.jpg",
+        "hidden/000000004795.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000025228.jpg",
+        "hidden/000000154004.jpg",
+        "hidden/000000021503.jpg",
+        "hidden/000000574297.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000061333.jpg",
+        "hidden/000000462371.jpg",
+        "hidden/000000105923.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000393838.jpg",
+        "hidden/000000464689.jpg",
+        "hidden/000000334767.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000168883.jpg",
+        "hidden/000000409630.jpg",
+        "hidden/000000479912.jpg",
+        "hidden/000000034417.jpg",
+        "hidden/000000116362.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000522889.jpg",
+        "hidden/000000468954.jpg",
+        "hidden/000000269866.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000179653.jpg",
+        "hidden/000000423104.jpg",
+        "hidden/000000289415.jpg",
+        "hidden/000000509403.jpg",
+        "hidden/000000523033.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000555412.jpg",
+        "hidden/000000450488.jpg",
+        "hidden/000000154004.jpg",
+        "hidden/000000390555.jpg",
+        "hidden/000000478136.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000183675.jpg",
+        "hidden/000000509258.jpg",
+        "hidden/000000109900.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000146831.jpg",
+        "hidden/000000379476.jpg",
+        "hidden/000000542089.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000446207.jpg",
+        "hidden/000000427655.jpg",
+        "hidden/000000334977.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000037740.jpg",
+        "hidden/000000489046.jpg",
+        "hidden/000000500211.jpg",
+        "hidden/000000419974.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000527960.jpg",
+        "hidden/000000298738.jpg",
+        "hidden/000000176847.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000074860.jpg",
+        "hidden/000000194216.jpg",
+        "hidden/000000236784.jpg",
+        "hidden/000000147498.jpg",
+        "hidden/000000253433.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000259640.jpg",
+        "hidden/000000314264.jpg",
+        "hidden/000000187243.jpg",
+        "hidden/000000458702.jpg",
+        "hidden/000000013729.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000351362.jpg",
+        "hidden/000000025228.jpg",
+        "hidden/000000213086.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000004395.jpg",
+        "hidden/000000161820.jpg",
+        "hidden/000000393226.jpg",
+        "hidden/000000526751.jpg",
+        "hidden/000000179174.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000471450.jpg",
+        "hidden/000000129416.jpg",
+        "hidden/000000242060.jpg",
+        "hidden/000000214720.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000051309.jpg",
+        "hidden/000000379800.jpg",
+        "hidden/000000052007.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000255483.jpg",
+        "hidden/000000282912.jpg",
+        "hidden/000000475223.jpg",
+        "hidden/000000109055.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000311518.jpg",
+        "hidden/000000036678.jpg",
+        "hidden/000000379800.jpg",
+        "hidden/000000507797.jpg",
+        "hidden/000000267351.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000365208.jpg",
+        "hidden/000000153669.jpg",
+        "hidden/000000455157.jpg",
+        "hidden/000000549738.jpg",
+        "hidden/000000300039.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000419601.jpg",
+        "hidden/000000297427.jpg",
+        "hidden/000000579158.jpg",
+        "hidden/000000565776.jpg",
+        "hidden/000000294783.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000455157.jpg",
+        "hidden/000000004134.jpg",
+        "hidden/000000048564.jpg",
+        "hidden/000000494913.jpg",
+        "hidden/000000266768.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000136915.jpg",
+        "hidden/000000084170.jpg",
+        "hidden/000000086956.jpg",
+        "hidden/000000172877.jpg",
+        "hidden/000000273760.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000430973.jpg",
+        "hidden/000000032861.jpg",
+        "hidden/000000450559.jpg",
+        "hidden/000000437514.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000151938.jpg",
+        "hidden/000000032861.jpg",
+        "hidden/000000051712.jpg",
+        "hidden/000000519611.jpg",
+        "hidden/000000372466.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000279887.jpg",
+        "hidden/000000147745.jpg",
+        "hidden/000000069138.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000222317.jpg",
+        "hidden/000000354829.jpg",
+        "hidden/000000236690.jpg",
+        "hidden/000000194724.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000522007.jpg",
+        "hidden/000000181816.jpg",
+        "hidden/000000441468.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000135673.jpg",
+        "hidden/000000083113.jpg",
+        "hidden/000000232646.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000513181.jpg",
+        "hidden/000000044195.jpg",
+        "hidden/000000571718.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000068286.jpg",
+        "hidden/000000025603.jpg",
+        "hidden/000000137294.jpg",
+        "hidden/000000530052.jpg",
+        "hidden/000000011760.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000044195.jpg",
+        "hidden/000000365385.jpg",
+        "hidden/000000495054.jpg",
+        "hidden/000000195045.jpg",
+        "hidden/000000451693.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000308587.jpg",
+        "hidden/000000375078.jpg",
+        "hidden/000000211042.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000454798.jpg",
+        "hidden/000000008899.jpg",
+        "hidden/000000248284.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000102805.jpg",
+        "hidden/000000459153.jpg",
+        "hidden/000000489924.jpg",
+        "hidden/000000460347.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000312192.jpg",
+        "hidden/000000292446.jpg",
+        "hidden/000000145020.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000256916.jpg",
+        "hidden/000000189436.jpg",
+        "hidden/000000180135.jpg",
+        "hidden/000000577584.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000475387.jpg",
+        "hidden/000000521956.jpg",
+        "hidden/000000385029.jpg",
+        "hidden/000000281409.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000172649.jpg",
+        "hidden/000000310862.jpg",
+        "hidden/000000163257.jpg",
+        "hidden/000000347664.jpg",
+        "hidden/000000036844.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000061471.jpg",
+        "hidden/000000478420.jpg",
+        "hidden/000000370270.jpg",
+        "hidden/000000167898.jpg",
+        "hidden/000000376206.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000173044.jpg",
+        "hidden/000000285047.jpg",
+        "hidden/000000162366.jpg",
+        "hidden/000000038118.jpg",
+        "hidden/000000173091.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000154004.jpg",
+        "hidden/000000213086.jpg",
+        "hidden/000000375763.jpg",
+        "hidden/000000304365.jpg",
+        "hidden/000000211042.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000353096.jpg",
+        "hidden/000000341719.jpg",
+        "hidden/000000234366.jpg",
+        "hidden/000000475223.jpg",
+        "hidden/000000071226.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000298697.jpg",
+        "hidden/000000402473.jpg",
+        "hidden/000000032811.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000567825.jpg",
+        "hidden/000000551350.jpg",
+        "hidden/000000402992.jpg",
+        "hidden/000000458702.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000088848.jpg",
+        "hidden/000000385190.jpg",
+        "hidden/000000182441.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000281693.jpg",
+        "hidden/000000390826.jpg",
+        "hidden/000000330554.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000203488.jpg",
+        "hidden/000000087470.jpg",
+        "hidden/000000136915.jpg",
+        "hidden/000000007816.jpg",
+        "hidden/000000193429.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000288762.jpg",
+        "hidden/000000365745.jpg",
+        "hidden/000000545730.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000039670.jpg",
+        "hidden/000000246454.jpg",
+        "hidden/000000308793.jpg",
+        "hidden/000000411754.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000403817.jpg",
+        "hidden/000000237864.jpg",
+        "hidden/000000224222.jpg",
+        "hidden/000000322895.jpg",
+        "hidden/000000126216.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000162581.jpg",
+        "hidden/000000454661.jpg",
+        "hidden/000000182021.jpg",
+        "hidden/000000084241.jpg",
+        "hidden/000000370486.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000402720.jpg",
+        "hidden/000000537355.jpg",
+        "hidden/000000289343.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000531495.jpg",
+        "hidden/000000275392.jpg",
+        "hidden/000000190853.jpg",
+        "hidden/000000472298.jpg",
+        "hidden/000000197388.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000522007.jpg",
+        "hidden/000000011699.jpg",
+        "hidden/000000555412.jpg",
+        "hidden/000000154644.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000293245.jpg",
+        "hidden/000000357816.jpg",
+        "hidden/000000526103.jpg",
+        "hidden/000000013729.jpg",
+        "hidden/000000002153.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000148957.jpg",
+        "hidden/000000344268.jpg",
+        "hidden/000000052462.jpg",
+        "hidden/000000529105.jpg",
+        "hidden/000000454750.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000476215.jpg",
+        "hidden/000000419408.jpg",
+        "hidden/000000474095.jpg",
+        "hidden/000000386457.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000489924.jpg",
+        "hidden/000000400803.jpg",
+        "hidden/000000245764.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000345261.jpg",
+        "hidden/000000551794.jpg",
+        "hidden/000000273493.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000107554.jpg",
+        "hidden/000000286182.jpg",
+        "hidden/000000471450.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000218424.jpg",
+        "hidden/000000236730.jpg",
+        "hidden/000000132622.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000250205.jpg",
+        "hidden/000000036660.jpg",
+        "hidden/000000281754.jpg",
+        "hidden/000000372577.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000171788.jpg",
+        "hidden/000000104455.jpg",
+        "hidden/000000218424.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000206487.jpg",
+        "hidden/000000485972.jpg",
+        "hidden/000000482275.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000435880.jpg",
+        "hidden/000000522889.jpg",
+        "hidden/000000458768.jpg",
+        "hidden/000000484893.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000405691.jpg",
+        "hidden/000000509403.jpg",
+        "hidden/000000363207.jpg",
+        "hidden/000000308793.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000292446.jpg",
+        "hidden/000000474028.jpg",
+        "hidden/000000415748.jpg",
+        "hidden/000000145591.jpg",
+        "hidden/000000263679.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000466416.jpg",
+        "hidden/000000343315.jpg",
+        "hidden/000000039956.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000102707.jpg",
+        "hidden/000000501368.jpg",
+        "hidden/000000313588.jpg",
+        "hidden/000000286908.jpg",
+        "hidden/000000152686.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000321790.jpg",
+        "hidden/000000284296.jpg",
+        "hidden/000000456143.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000372307.jpg",
+        "hidden/000000194216.jpg",
+        "hidden/000000257896.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000162858.jpg",
+        "hidden/000000579818.jpg",
+        "hidden/000000269314.jpg",
+        "hidden/000000253819.jpg",
+        "hidden/000000387098.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000400161.jpg",
+        "hidden/000000359219.jpg",
+        "hidden/000000172946.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000522007.jpg",
+        "hidden/000000222825.jpg",
+        "hidden/000000327780.jpg",
+        "hidden/000000295231.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000025139.jpg",
+        "hidden/000000237118.jpg",
+        "hidden/000000231527.jpg",
+        "hidden/000000023272.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000498807.jpg",
+        "hidden/000000523241.jpg",
+        "hidden/000000297698.jpg",
+        "hidden/000000169076.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000252294.jpg",
+        "hidden/000000286503.jpg",
+        "hidden/000000012062.jpg",
+        "hidden/000000298396.jpg",
+        "hidden/000000368684.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000090891.jpg",
+        "hidden/000000504635.jpg",
+        "hidden/000000344795.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000433915.jpg",
+        "hidden/000000365207.jpg",
+        "hidden/000000143961.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000007088.jpg",
+        "hidden/000000269314.jpg",
+        "hidden/000000308430.jpg",
+        "hidden/000000187144.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000399462.jpg",
+        "hidden/000000256941.jpg",
+        "hidden/000000240940.jpg",
+        "hidden/000000547886.jpg",
+        "hidden/000000529528.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000023899.jpg",
+        "hidden/000000193429.jpg",
+        "hidden/000000162581.jpg",
+        "hidden/000000383443.jpg",
+        "hidden/000000013291.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000054654.jpg",
+        "hidden/000000535858.jpg",
+        "hidden/000000292488.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000085478.jpg",
+        "hidden/000000080273.jpg",
+        "hidden/000000416534.jpg",
+        "hidden/000000085089.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000369757.jpg",
+        "hidden/000000334767.jpg",
+        "hidden/000000147415.jpg",
+        "hidden/000000555050.jpg",
+        "hidden/000000346905.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000450559.jpg",
+        "hidden/000000038210.jpg",
+        "hidden/000000396518.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000163746.jpg",
+        "hidden/000000190841.jpg",
+        "hidden/000000435880.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000400803.jpg",
+        "hidden/000000230993.jpg",
+        "hidden/000000007386.jpg",
+        "hidden/000000173799.jpg",
+        "hidden/000000309678.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000172935.jpg",
+        "hidden/000000373382.jpg",
+        "hidden/000000546219.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000400803.jpg",
+        "hidden/000000049060.jpg",
+        "hidden/000000272148.jpg",
+        "hidden/000000206271.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000216636.jpg",
+        "hidden/000000116208.jpg",
+        "hidden/000000297022.jpg",
+        "hidden/000000569565.jpg",
+        "hidden/000000411530.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000481159.jpg",
+        "hidden/000000499181.jpg",
+        "hidden/000000390301.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000009483.jpg",
+        "hidden/000000397133.jpg",
+        "hidden/000000057760.jpg",
+        "hidden/000000053626.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000435205.jpg",
+        "hidden/000000192964.jpg",
+        "hidden/000000012120.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000027972.jpg",
+        "hidden/000000066926.jpg",
+        "hidden/000000467511.jpg",
+        "hidden/000000131379.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000276434.jpg",
+        "hidden/000000231527.jpg",
+        "hidden/000000120777.jpg",
+        "hidden/000000424162.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000376278.jpg",
+        "hidden/000000025560.jpg",
+        "hidden/000000530052.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000407298.jpg",
+        "hidden/000000466085.jpg",
+        "hidden/000000213035.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000117914.jpg",
+        "hidden/000000468245.jpg",
+        "hidden/000000293474.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000447611.jpg",
+        "hidden/000000301563.jpg",
+        "hidden/000000285047.jpg",
+        "hidden/000000523175.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000386457.jpg",
+        "hidden/000000159112.jpg",
+        "hidden/000000222991.jpg",
+        "hidden/000000429011.jpg",
+        "hidden/000000302452.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000338718.jpg",
+        "hidden/000000262631.jpg",
+        "hidden/000000263299.jpg",
+        "hidden/000000201025.jpg",
+        "hidden/000000172617.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000090891.jpg",
+        "hidden/000000563349.jpg",
+        "hidden/000000520531.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000234366.jpg",
+        "hidden/000000229601.jpg",
+        "hidden/000000397351.jpg",
+        "hidden/000000558073.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000034760.jpg",
+        "hidden/000000167122.jpg",
+        "hidden/000000163257.jpg",
+        "hidden/000000079031.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000216296.jpg",
+        "hidden/000000104803.jpg",
+        "hidden/000000353096.jpg",
+        "hidden/000000419601.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000006763.jpg",
+        "hidden/000000297698.jpg",
+        "hidden/000000270402.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000195754.jpg",
+        "hidden/000000286507.jpg",
+        "hidden/000000102805.jpg",
+        "hidden/000000401446.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000038210.jpg",
+        "hidden/000000289393.jpg",
+        "hidden/000000172856.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000434204.jpg",
+        "hidden/000000356531.jpg",
+        "hidden/000000232649.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000522156.jpg",
+        "hidden/000000395701.jpg",
+        "hidden/000000263679.jpg",
+        "hidden/000000177065.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000001532.jpg",
+        "hidden/000000232244.jpg",
+        "hidden/000000033104.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000069138.jpg",
+        "hidden/000000424162.jpg",
+        "hidden/000000513181.jpg",
+        "hidden/000000151516.jpg",
+        "hidden/000000541634.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000137246.jpg",
+        "hidden/000000121417.jpg",
+        "hidden/000000288042.jpg",
+        "hidden/000000121242.jpg",
+        "hidden/000000476258.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000377000.jpg",
+        "hidden/000000464476.jpg",
+        "hidden/000000013291.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000317433.jpg",
+        "hidden/000000202001.jpg",
+        "hidden/000000226903.jpg",
+        "hidden/000000121153.jpg",
+        "hidden/000000341469.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000122745.jpg",
+        "hidden/000000096427.jpg",
+        "hidden/000000484978.jpg",
+        "hidden/000000565607.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000492362.jpg",
+        "hidden/000000009448.jpg",
+        "hidden/000000088269.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000354829.jpg",
+        "hidden/000000466085.jpg",
+        "hidden/000000488270.jpg",
+        "hidden/000000145020.jpg",
+        "hidden/000000428562.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000312421.jpg",
+        "hidden/000000285894.jpg",
+        "hidden/000000436617.jpg",
+        "hidden/000000517056.jpg",
+        "hidden/000000458768.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000473015.jpg",
+        "hidden/000000563653.jpg",
+        "hidden/000000143961.jpg",
+        "hidden/000000397351.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000239318.jpg",
+        "hidden/000000312237.jpg",
+        "hidden/000000003934.jpg",
+        "hidden/000000038118.jpg",
+        "hidden/000000066886.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000174123.jpg",
+        "hidden/000000023230.jpg",
+        "hidden/000000172877.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000116825.jpg",
+        "hidden/000000273617.jpg",
+        "hidden/000000376206.jpg",
+        "hidden/000000278749.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000335800.jpg",
+        "hidden/000000447789.jpg",
+        "hidden/000000018837.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000503841.jpg",
+        "hidden/000000522007.jpg",
+        "hidden/000000149770.jpg",
+        "hidden/000000155451.jpg",
+        "hidden/000000454750.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000151480.jpg",
+        "hidden/000000474452.jpg",
+        "hidden/000000546823.jpg",
+        "hidden/000000489924.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000267940.jpg",
+        "hidden/000000478286.jpg",
+        "hidden/000000245651.jpg",
+        "hidden/000000082696.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000309173.jpg",
+        "hidden/000000163746.jpg",
+        "hidden/000000386912.jpg",
+        "hidden/000000478420.jpg",
+        "hidden/000000116206.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000026564.jpg",
+        "hidden/000000038070.jpg",
+        "hidden/000000076416.jpg",
+        "hidden/000000013546.jpg",
+        "hidden/000000433915.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000433103.jpg",
+        "hidden/000000295231.jpg",
+        "hidden/000000050943.jpg",
+        "hidden/000000250205.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000343315.jpg",
+        "hidden/000000297595.jpg",
+        "hidden/000000163951.jpg",
+        "hidden/000000068078.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000572388.jpg",
+        "hidden/000000013291.jpg",
+        "hidden/000000493334.jpg",
+        "hidden/000000044652.jpg",
+        "hidden/000000202445.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000035062.jpg",
+        "hidden/000000213255.jpg",
+        "hidden/000000288882.jpg",
+        "hidden/000000169076.jpg",
+        "hidden/000000567825.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000414261.jpg",
+        "hidden/000000185292.jpg",
+        "hidden/000000509258.jpg",
+        "hidden/000000433134.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000240250.jpg",
+        "hidden/000000474452.jpg",
+        "hidden/000000083531.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000013729.jpg",
+        "hidden/000000017627.jpg",
+        "hidden/000000095843.jpg",
+        "hidden/000000409424.jpg",
+        "hidden/000000430973.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000154339.jpg",
+        "hidden/000000267169.jpg",
+        "hidden/000000286507.jpg",
+        "hidden/000000091779.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000014038.jpg",
+        "hidden/000000217060.jpg",
+        "hidden/000000261706.jpg",
+        "hidden/000000034760.jpg",
+        "hidden/000000224119.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000130586.jpg",
+        "hidden/000000200667.jpg",
+        "hidden/000000074058.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000523241.jpg",
+        "hidden/000000367680.jpg",
+        "hidden/000000231527.jpg",
+        "hidden/000000160666.jpg",
+        "hidden/000000508602.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000093717.jpg",
+        "hidden/000000507667.jpg",
+        "hidden/000000398377.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000253433.jpg",
+        "hidden/000000360393.jpg",
+        "hidden/000000284106.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000236599.jpg",
+        "hidden/000000491497.jpg",
+        "hidden/000000365655.jpg",
+        "hidden/000000061471.jpg",
+        "hidden/000000545594.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000168974.jpg",
+        "hidden/000000008844.jpg",
+        "hidden/000000194216.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000084241.jpg",
+        "hidden/000000327701.jpg",
+        "hidden/000000521141.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000039480.jpg",
+        "hidden/000000038210.jpg",
+        "hidden/000000551780.jpg",
+        "hidden/000000292446.jpg",
+        "hidden/000000009448.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000558073.jpg",
+        "hidden/000000182417.jpg",
+        "hidden/000000016439.jpg",
+        "hidden/000000027186.jpg",
+        "hidden/000000289059.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000445792.jpg",
+        "hidden/000000010092.jpg",
+        "hidden/000000520910.jpg",
+        "hidden/000000093717.jpg",
+        "hidden/000000486479.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000055002.jpg",
+        "hidden/000000153669.jpg",
+        "hidden/000000113867.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000456143.jpg",
+        "hidden/000000556193.jpg",
+        "hidden/000000253002.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000200667.jpg",
+        "hidden/000000546219.jpg",
+        "hidden/000000466085.jpg",
+        "hidden/000000499622.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000559543.jpg",
+        "hidden/000000265518.jpg",
+        "hidden/000000043816.jpg",
+        "hidden/000000167067.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000554838.jpg",
+        "hidden/000000146825.jpg",
+        "hidden/000000053529.jpg",
+        "hidden/000000342128.jpg",
+        "hidden/000000065074.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000498919.jpg",
+        "hidden/000000473237.jpg",
+        "hidden/000000180135.jpg",
+        "hidden/000000137106.jpg",
+        "hidden/000000190307.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000018770.jpg",
+        "hidden/000000458255.jpg",
+        "hidden/000000499768.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000252216.jpg",
+        "hidden/000000437351.jpg",
+        "hidden/000000287874.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000358923.jpg",
+        "hidden/000000572900.jpg",
+        "hidden/000000453341.jpg",
+        "hidden/000000099428.jpg",
+        "hidden/000000082688.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000293245.jpg",
+        "hidden/000000128675.jpg",
+        "hidden/000000277005.jpg",
+        "hidden/000000581317.jpg",
+        "hidden/000000283037.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000270402.jpg",
+        "hidden/000000545007.jpg",
+        "hidden/000000285894.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000171382.jpg",
+        "hidden/000000025139.jpg",
+        "hidden/000000439525.jpg",
+        "hidden/000000095899.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000411938.jpg",
+        "hidden/000000484978.jpg",
+        "hidden/000000385029.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000120572.jpg",
+        "hidden/000000377486.jpg",
+        "hidden/000000207585.jpg",
+        "hidden/000000442161.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000571718.jpg",
+        "hidden/000000455219.jpg",
+        "hidden/000000066523.jpg",
+        "hidden/000000369442.jpg",
+        "hidden/000000467776.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000416885.jpg",
+        "hidden/000000140203.jpg",
+        "hidden/000000131273.jpg",
+        "hidden/000000378605.jpg",
+        "hidden/000000423971.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000452891.jpg",
+        "hidden/000000168883.jpg",
+        "hidden/000000488592.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000128675.jpg",
+        "hidden/000000184338.jpg",
+        "hidden/000000311789.jpg",
+        "hidden/000000080671.jpg",
+        "hidden/000000494863.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000036844.jpg",
+        "hidden/000000374369.jpg",
+        "hidden/000000527220.jpg",
+        "hidden/000000266768.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000389381.jpg",
+        "hidden/000000125806.jpg",
+        "hidden/000000532855.jpg",
+        "hidden/000000338325.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000386134.jpg",
+        "hidden/000000485844.jpg",
+        "hidden/000000559547.jpg",
+        "hidden/000000293794.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000226171.jpg",
+        "hidden/000000206831.jpg",
+        "hidden/000000320554.jpg",
+        "hidden/000000414795.jpg",
+        "hidden/000000426329.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000231580.jpg",
+        "hidden/000000184978.jpg",
+        "hidden/000000031620.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000370711.jpg",
+        "hidden/000000200421.jpg",
+        "hidden/000000239274.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000157847.jpg",
+        "hidden/000000277020.jpg",
+        "hidden/000000042276.jpg",
+        "hidden/000000436617.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000403817.jpg",
+        "hidden/000000322610.jpg",
+        "hidden/000000493334.jpg",
+        "hidden/000000145591.jpg",
+        "hidden/000000560911.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000439180.jpg",
+        "hidden/000000057150.jpg",
+        "hidden/000000362682.jpg",
+        "hidden/000000402473.jpg",
+        "hidden/000000159684.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000279887.jpg",
+        "hidden/000000493334.jpg",
+        "hidden/000000282912.jpg",
+        "hidden/000000037777.jpg",
+        "hidden/000000172617.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000265108.jpg",
+        "hidden/000000078032.jpg",
+        "hidden/000000151820.jpg",
+        "hidden/000000253002.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000104782.jpg",
+        "hidden/000000455624.jpg",
+        "hidden/000000447611.jpg",
+        "hidden/000000129062.jpg",
+        "hidden/000000550714.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000356428.jpg",
+        "hidden/000000392933.jpg",
+        "hidden/000000243626.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000465179.jpg",
+        "hidden/000000507235.jpg",
+        "hidden/000000183246.jpg",
+        "hidden/000000229659.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000414170.jpg",
+        "hidden/000000555597.jpg",
+        "hidden/000000148783.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000193162.jpg",
+        "hidden/000000173033.jpg",
+        "hidden/000000248284.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000106389.jpg",
+        "hidden/000000260470.jpg",
+        "hidden/000000375078.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000052507.jpg",
+        "hidden/000000197528.jpg",
+        "hidden/000000140929.jpg",
+        "hidden/000000297562.jpg",
+        "hidden/000000166259.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000100510.jpg",
+        "hidden/000000163562.jpg",
+        "hidden/000000068387.jpg",
+        "hidden/000000016228.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000097988.jpg",
+        "hidden/000000414676.jpg",
+        "hidden/000000377670.jpg",
+        "hidden/000000533206.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000481386.jpg",
+        "hidden/000000555412.jpg",
+        "hidden/000000199977.jpg",
+        "hidden/000000151820.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000213830.jpg",
+        "hidden/000000319100.jpg",
+        "hidden/000000175443.jpg",
+        "hidden/000000370486.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000329041.jpg",
+        "hidden/000000344059.jpg",
+        "hidden/000000493613.jpg",
+        "hidden/000000393569.jpg",
+        "hidden/000000488736.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000138856.jpg",
+        "hidden/000000174231.jpg",
+        "hidden/000000270244.jpg",
+        "hidden/000000120777.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000172877.jpg",
+        "hidden/000000262938.jpg",
+        "hidden/000000094326.jpg",
+        "hidden/000000490470.jpg",
+        "hidden/000000251572.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000203488.jpg",
+        "hidden/000000377000.jpg",
+        "hidden/000000157847.jpg",
+        "hidden/000000203294.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000283038.jpg",
+        "hidden/000000087742.jpg",
+        "hidden/000000239717.jpg",
+        "hidden/000000396903.jpg",
+        "hidden/000000173799.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000013546.jpg",
+        "hidden/000000475572.jpg",
+        "hidden/000000109976.jpg",
+        "hidden/000000014038.jpg",
+        "hidden/000000012280.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000566923.jpg",
+        "hidden/000000499181.jpg",
+        "hidden/000000114884.jpg",
+        "hidden/000000572388.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000067310.jpg",
+        "hidden/000000509719.jpg",
+        "hidden/000000096549.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000334530.jpg",
+        "hidden/000000133418.jpg",
+        "hidden/000000064523.jpg",
+        "hidden/000000279730.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000006763.jpg",
+        "hidden/000000424349.jpg",
+        "hidden/000000479912.jpg",
+        "hidden/000000296649.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000061171.jpg",
+        "hidden/000000256407.jpg",
+        "hidden/000000365745.jpg",
+        "hidden/000000099428.jpg",
+        "hidden/000000199055.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000549055.jpg",
+        "hidden/000000551815.jpg",
+        "hidden/000000455301.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000579655.jpg",
+        "hidden/000000025139.jpg",
+        "hidden/000000104782.jpg",
+        "hidden/000000109976.jpg",
+        "hidden/000000074092.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000447314.jpg",
+        "hidden/000000410456.jpg",
+        "hidden/000000262938.jpg",
+        "hidden/000000187990.jpg",
+        "hidden/000000201934.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000242411.jpg",
+        "hidden/000000576566.jpg",
+        "hidden/000000177934.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000128112.jpg",
+        "hidden/000000240250.jpg",
+        "hidden/000000150265.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000160666.jpg",
+        "hidden/000000370677.jpg",
+        "hidden/000000423519.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000016249.jpg",
+        "hidden/000000370818.jpg",
+        "hidden/000000370999.jpg",
+        "hidden/000000232684.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000411953.jpg",
+        "hidden/000000526751.jpg",
+        "hidden/000000416534.jpg",
+        "hidden/000000573008.jpg",
+        "hidden/000000557672.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000011149.jpg",
+        "hidden/000000357060.jpg",
+        "hidden/000000106389.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000052462.jpg",
+        "hidden/000000192871.jpg",
+        "hidden/000000226147.jpg",
+        "hidden/000000251119.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000466602.jpg",
+        "hidden/000000403385.jpg",
+        "hidden/000000068078.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000201676.jpg",
+        "hidden/000000449909.jpg",
+        "hidden/000000009590.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000300155.jpg",
+        "hidden/000000566042.jpg",
+        "hidden/000000508101.jpg",
+        "hidden/000000090155.jpg",
+        "hidden/000000459662.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000338191.jpg",
+        "hidden/000000250205.jpg",
+        "hidden/000000009590.jpg",
+        "hidden/000000565607.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000360393.jpg",
+        "hidden/000000216277.jpg",
+        "hidden/000000166918.jpg",
+        "hidden/000000217948.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000056288.jpg",
+        "hidden/000000253835.jpg",
+        "hidden/000000362716.jpg",
+        "hidden/000000577976.jpg",
+        "hidden/000000176857.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000255165.jpg",
+        "hidden/000000437331.jpg",
+        "hidden/000000404484.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000557672.jpg",
+        "hidden/000000384850.jpg",
+        "hidden/000000437351.jpg",
+        "hidden/000000306582.jpg",
+        "hidden/000000157807.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000267434.jpg",
+        "hidden/000000521141.jpg",
+        "hidden/000000419379.jpg",
+        "hidden/000000018150.jpg",
+        "hidden/000000004765.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000509008.jpg",
+        "hidden/000000549220.jpg",
+        "hidden/000000229601.jpg",
+        "hidden/000000001761.jpg",
+        "hidden/000000437514.jpg"
+      ],
+      "question": "Compare these images and explain, in detail, what objects, people, or activities appear in each one.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000440171.jpg",
+        "hidden/000000225405.jpg",
+        "hidden/000000121242.jpg",
+        "hidden/000000408774.jpg",
+        "hidden/000000378605.jpg"
+      ],
+      "question": "Look closely at each image and write a detailed description covering the setting, objects, and any people or animals present.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    },
+    {
+      "images": [
+        "hidden/000000008629.jpg",
+        "hidden/000000127494.jpg",
+        "hidden/000000179653.jpg"
+      ],
+      "question": "Describe everything you can see across these images in detail, noting what is similar and what is different between them.",
+      "min_pixels": 1200000,
+      "max_pixels": 1800000
+    }
+  ]
+}
