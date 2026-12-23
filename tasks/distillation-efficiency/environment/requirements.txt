@@ -1,0 +1,6 @@
+transformers==4.53.2
+tokenizers==0.21.2
+safetensors==0.5.3
+huggingface_hub==0.33.4
+pyarrow==20.0.0
+numpy==2.2.6

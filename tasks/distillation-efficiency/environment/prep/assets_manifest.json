@@ -1,0 +1,36 @@
+{
+ "teacher": {
+  "repo": "openai-community/gpt2-xl",
+  "revision": "15ea56dee5df4983c59b2538573817e1667135e2",
+  "license": "Modified MIT (https://github.com/openai/gpt-2/blob/master/LICENSE)",
+  "files": {
+   "config.json": "be48115d52314bc27327e160bf10197760db02ea689d10adb24db4102edf7a8a",
+   "generation_config.json": "b90eadacf585a743a30ea51e8b5c88b8d282a2a34dc0c7e556d0987cdbd68805",
+   "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+   "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+   "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f",
+   "vocab.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+   "model.safetensors": "0f8b28eb05a8075f48b61b6f35332978c74fc7763fa9fb4051a1c30511736a6a"
+  }
+ },
+ "data": {
+  "repo": "HuggingFaceFW/fineweb",
+  "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+  "file": "sample/10BT/000_00000.parquet",
+  "license": "ODC-By 1.0",
+  "splits": {
+   "pool": {
+    "doc_start": 0,
+    "doc_stop": 14300,
+    "tokens": 10000000,
+    "sha256": "233d698791edd3d445fdd375378a1f047b89220bf8f850a92025fbf3f0fbb7ac"
+   },
+   "dev": {
+    "doc_start": 14300,
+    "doc_stop": 15900,
+    "tokens": 1024000,
+    "sha256": "894ce873068869a89f9405592f5d9bf7ae4e4eb024ed3b2274758478774f6f24"
+   }
+  }
+ }
+}

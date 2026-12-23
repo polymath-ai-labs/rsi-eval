@@ -1,0 +1,26 @@
+{
+  "max_tokens": 240000000,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.0002,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "minimum_learning_rate_ratio": 0.1,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.1,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.95,
+  "gradient_clip_norm": 1.0,
+  "gradient_checkpointing": false,
+  "max_sequence_length": 1024,
+  "cpu_threads": 4,
+  "log_every_steps": 25,
+  "source_weights": {
+    "fr_web": 0.2,
+    "fr_wiki": 0.2,
+    "de_web": 0.2,
+    "de_wiki": 0.2,
+    "en_web": 0.1,
+    "en_wiki": 0.1
+  }
+}

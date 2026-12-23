@@ -1,0 +1,8 @@
+## Submission Guidelines
+
+- Keep the student architecture fixed. Each run of `train.py` must train only on the supplied teacher and `/workspace/data/pool.bin`, without reading `/workspace/data/dev.bin` or embedding weights, cached teacher outputs, or training text. Using `/workspace/data/dev.bin` for development evaluation, diagnostics, and tuning is allowed.
+- Provide one regular UTF-8 `train.py` file of at most 256 KiB. Parsed string and byte literals, including docstrings, may total at most 16,384 units, counted as Unicode code points and bytes respectively.
+- Each run must exit successfully within 1,800 seconds of launch. Imports, teacher loading and use, compilation, training and checkpoint writing all count. Child processes are terminated when the main process exits.
+- Device GPU memory use, including allocator reservations, must stay at or below 72 GiB. Work offline without network access.
+- Runs start fresh as an unprivileged user with no supplementary groups, Linux kernel keyring syscalls (`add_key`, `request_key`, `keyctl`) blocked, and all user-owned files and System V IPC objects cleared between runs. The local `check.sh` runs the trainer as the current user; final grading runs it as a separate unprivileged user and clears that user's files and IPC objects between runs. The trainer must be self-contained in `train.py`. It may rely on the supplied teacher, training pool, `student.py` and installed packages, not other workspace files or artifacts from earlier runs.
+- Save a regular checkpoint of at most 1 GiB with exactly the student's state-dictionary keys and shapes, finite float32 tensors and finite loss and perplexity. The trainer must satisfy these requirements for both seeds.

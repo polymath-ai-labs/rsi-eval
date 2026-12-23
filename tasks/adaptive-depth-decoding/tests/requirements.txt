@@ -1,0 +1,4 @@
+transformers==4.56.2
+safetensors==0.6.2
+huggingface_hub==0.35.3
+numpy==2.2.6

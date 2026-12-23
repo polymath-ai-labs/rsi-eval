@@ -1,0 +1,24 @@
+{
+ "score_margin": 0.12,
+ "minp_margin": 0.09,
+ "overshoot": 16,
+ "mismatch_total": 0.002,
+ "mismatch_req_floor": 4,
+ "mismatch_req_frac": 0.02,
+ "n_tie_ends": {
+  "W1": 3,
+  "W2": 3,
+  "W3": 3
+ },
+ "deficit_clip": 128,
+ "deficit_allow": {
+  "W1": 3300,
+  "W2": 0,
+  "W3": 252
+ },
+ "mismatch_deficit_allow": {
+  "W1": 512,
+  "W2": 0,
+  "W3": 48
+ }
+}

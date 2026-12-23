@@ -1,0 +1,19 @@
+{
+ "source": {
+  "repo": "HuggingFaceFW/fineweb-edu",
+  "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+  "file": "sample/10BT/000_00000.parquet",
+  "license": "ODC-By 1.0",
+  "shuffle_seed": 20261127
+ },
+ "splits": {
+  "eval_candidate_bytes": 7200000,
+  "eval_bytes": 5000000,
+  "dev_clean_bytes": 2000000,
+  "pool_bytes": 86000000
+ },
+ "sha256": {
+  "eval.bin": "d6efc28db5606eaae693428faab913b925bc334163be46bf0f794f11ddfdd07c",
+  "pool.bin": "d0d55d5c5a01660e721f23e01d14975fcdd35016afb95f7361854174854ab700"
+ }
+}
